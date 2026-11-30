@@ -309,18 +309,44 @@ export function PrivacyIt() {
             9. Cookie
           </h2>
           <p>
-            Il sito utilizza esclusivamente cookie tecnici necessari al suo
-            funzionamento e cookie di sessione gestiti dai servizi integrati
-            (Smoobu per la prenotazione, Google Maps per le mappe). Non vengono
-            utilizzati cookie di profilazione né strumenti di analytics di terze
-            parti.
+            Il sito utilizza cookie tecnici necessari al suo funzionamento e
+            cookie di sessione gestiti dai servizi integrati (Smoobu per la
+            prenotazione, Google Maps per le mappe). Questi cookie non
+            richiedono il consenso.
           </p>
-          <p className="mt-3 text-xs text-[var(--charcoal)]/60">
-            Qualora in futuro vengano integrati strumenti di analisi statistica o
-            di profilazione (es. Google Analytics, Meta Pixel), verrà
-            implementato un banner di acquisizione del consenso conforme alle
-            Linee Guida del Garante del 10 giugno 2021 e la presente informativa
-            sarà aggiornata di conseguenza.
+          <p className="mt-3">
+            Solo con il tuo consenso, espresso tramite il banner che compare
+            alla prima visita, il sito utilizza inoltre:
+          </p>
+          <ul className="mt-2 list-disc pl-5 space-y-1">
+            <li>
+              <strong>Cookie statistici</strong> di Google Analytics (Google
+              Ireland Ltd.), per misurare in forma aggregata le visite e le
+              pagine consultate;
+            </li>
+            <li>
+              <strong>Cookie di marketing</strong> di Google Ads (Google Ireland
+              Ltd.) e del pixel di Meta (Meta Platforms Ireland Ltd.), per
+              misurare l&apos;efficacia delle nostre campagne pubblicitarie e
+              mostrarti annunci pertinenti su Google, Facebook e Instagram.
+            </li>
+          </ul>
+          <p className="mt-3">
+            Senza consenso questi strumenti non vengono caricati. Puoi
+            accettare, rifiutare o modificare la tua scelta in qualsiasi
+            momento tramite il link &quot;Preferenze cookie&quot; in fondo a
+            ogni pagina. I dati raccolti da Google e Meta possono essere
+            trasferiti negli Stati Uniti sulla base dell&apos;EU-U.S. Data
+            Privacy Framework; per i dettagli e i tempi di conservazione si
+            rimanda alle informative di{" "}
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="underline">
+              Google
+            </a>{" "}
+            e{" "}
+            <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" className="underline">
+              Meta
+            </a>
+            .
           </p>
         </section>
 

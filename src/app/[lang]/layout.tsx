@@ -4,7 +4,9 @@ import { notFound } from "next/navigation";
 import "../globals.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
-import { isLocale, locales, type Locale } from "@/i18n/config";
+import { CookieConsent } from "@/components/cookie-consent";
+import { hasTracking } from "@/lib/tracking";
+import { isLocale, locales, localizedPath, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 
 const jost = Jost({
@@ -63,6 +65,12 @@ export default async function RootLayout({
         <Header lang={locale} nav={dict.nav} switchLabel={dict.switchLanguage} />
         {children}
         <Footer lang={locale} dict={dict.footer} />
+        {hasTracking && (
+          <CookieConsent
+            labels={dict.cookies}
+            policyHref={localizedPath(locale, "/privacy-policy")}
+          />
+        )}
       </body>
     </html>
   );

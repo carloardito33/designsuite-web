@@ -140,6 +140,15 @@ export const it = {
     rights: "© {year} Designsuite. Tutti i diritti riservati.",
     privacy: "Privacy Policy",
     terms: "Termini e Condizioni",
+    cookiePrefs: "Preferenze cookie",
+  },
+
+  cookies: {
+    text: "Usiamo cookie tecnici necessari al sito e, solo con il tuo consenso, cookie di statistica (Google Analytics) e di marketing (Google Ads, Meta) per capire come viene usato il sito e mostrarti annunci pertinenti. Puoi cambiare idea in qualsiasi momento da \"Preferenze cookie\" in fondo alla pagina.",
+    accept: "Accetta tutti",
+    reject: "Solo necessari",
+    policy: "Informativa",
+    close: "Chiudi e rifiuta",
   },
 
   guestInfo: {

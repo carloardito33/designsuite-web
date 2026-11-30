@@ -304,17 +304,43 @@ export function PrivacyEn() {
             9. Cookies
           </h2>
           <p>
-            The site uses only technical cookies necessary for its operation and
+            The site uses technical cookies necessary for its operation and
             session cookies managed by the integrated services (Smoobu for
-            bookings, Google Maps for maps). No profiling cookies or third-party
-            analytics tools are used.
+            bookings, Google Maps for maps). These cookies do not require
+            consent.
           </p>
-          <p className="mt-3 text-xs text-[var(--charcoal)]/60">
-            Should statistical analysis or profiling tools (e.g. Google
-            Analytics, Meta Pixel) be integrated in the future, a consent banner
-            compliant with the Italian Data Protection Authority Guidelines of 10
-            June 2021 will be implemented and this notice will be updated
-            accordingly.
+          <p className="mt-3">
+            Only with your consent, given through the banner shown on your
+            first visit, the site also uses:
+          </p>
+          <ul className="mt-2 list-disc pl-5 space-y-1">
+            <li>
+              <strong>Statistics cookies</strong> from Google Analytics (Google
+              Ireland Ltd.), to measure visits and pages viewed in aggregate
+              form;
+            </li>
+            <li>
+              <strong>Marketing cookies</strong> from Google Ads (Google Ireland
+              Ltd.) and the Meta pixel (Meta Platforms Ireland Ltd.), to measure
+              the effectiveness of our advertising campaigns and show you
+              relevant ads on Google, Facebook and Instagram.
+            </li>
+          </ul>
+          <p className="mt-3">
+            Without consent these tools are not loaded. You can accept, reject
+            or change your choice at any time via the &quot;Cookie
+            preferences&quot; link at the bottom of every page. Data collected
+            by Google and Meta may be transferred to the United States under
+            the EU-U.S. Data Privacy Framework; for details and retention
+            periods please refer to the privacy notices of{" "}
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" className="underline">
+              Google
+            </a>{" "}
+            and{" "}
+            <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer" className="underline">
+              Meta
+            </a>
+            .
           </p>
         </section>
 

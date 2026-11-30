@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { EMAIL } from "@/lib/properties";
+import { hasTracking } from "@/lib/tracking";
+import { CookiePreferencesLink } from "@/components/cookie-consent";
 import { localizedPath, t, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 
@@ -74,6 +76,7 @@ export function Footer({
           <Link href={localizedPath(lang, "/termini-e-condizioni")}>
             {dict.terms}
           </Link>
+          {hasTracking && <CookiePreferencesLink label={dict.cookiePrefs} />}
         </div>
       </div>
     </footer>
