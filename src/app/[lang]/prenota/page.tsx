@@ -4,14 +4,16 @@ import { isLocale, localizedPath } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 import { localizeProperty, properties } from "@/lib/properties";
 import { pageAlternates } from "@/lib/seo";
-import { PrenotaCarousel, type PrenotaHome } from "./PrenotaCarousel";
+import type { PrenotaHome } from "./PrenotaCarousel";
+// Versione precedente, con le case affiancate: sostituire PrenotaStack con PrenotaCarousel.
+import { PrenotaStack } from "./PrenotaStack";
 
 /** Prezzo minimo a notte mostrato sulle card (stesso valore della home). */
 const PRICE_FROM: Record<string, number> = {
   "villa-crea": 400,
   "bosco-degli-ulivi": 300,
-  "suite-porta-romana": 120,
-  "suite-porta-romana-2": 120,
+  "suite-porta-romana": 90,
+  "suite-porta-romana-2": 90,
 };
 
 /** Ordine delle case nel carosello: prima il Salento, poi Milano. */
@@ -57,7 +59,7 @@ export default async function PrenotaPage({
     });
 
   return (
-    <PrenotaCarousel
+    <PrenotaStack
       lang={lang}
       homes={homes}
       labels={d.prenota}

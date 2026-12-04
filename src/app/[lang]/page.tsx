@@ -133,7 +133,7 @@ export default async function Home({
                 bgClass="milano-1"
                 location={d.residences.milano.cardLocation}
                 tags={[d.residences.tagIdealFor2, d.residences.tagUpTo4]}
-                priceFromEUR={120}
+                priceFromEUR={90}
                 labels={cardLabels}
               />
               <PropertyCard
@@ -142,7 +142,7 @@ export default async function Home({
                 bgClass="milano-2"
                 location={d.residences.milano.cardLocation}
                 tags={[d.residences.tagIdealFor2, d.residences.tagUpTo4]}
-                priceFromEUR={120}
+                priceFromEUR={90}
                 labels={cardLabels}
               />
             </div>
