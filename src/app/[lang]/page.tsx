@@ -1,8 +1,20 @@
+import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PropertyCard } from "@/components/property-card";
 import { getProperty } from "@/lib/properties";
 import { isLocale, t } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
+import { pageAlternates } from "@/lib/seo";
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  if (!isLocale(lang)) return {};
+  return { alternates: pageAlternates(lang, "/") };
+}
 
 const TRUST_ICONS = [
   "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z",

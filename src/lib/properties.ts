@@ -113,7 +113,7 @@ export const properties: Property[] = [
           "Cuoco privato (su richiesta)",
         ],
         metaTitle:
-          "Bosco degli Ulivi — Villa con Piscina Privata tra gli Ulivi, Leuca (Salento)",
+          "Bosco degli Ulivi: villa con piscina tra gli ulivi a Morciano di Leuca, Salento",
         metaDescription:
           "Villa di charme progettata da architetto, immersa tra ulivi secolari nel Sud Salento. Piscina 12×4 m, 3 camere, 2 bagni, fino a 6 ospiti. A pochi minuti dalle spiagge.",
       },
@@ -158,7 +158,7 @@ export const properties: Property[] = [
           "Private chef (on request)",
         ],
         metaTitle:
-          "Bosco degli Ulivi — Villa with Private Pool among Olive Trees, Leuca, Salento",
+          "Bosco degli Ulivi: Villa with Private Pool in Morciano di Leuca, Salento",
         metaDescription:
           "Architect-designed charming villa set among centuries-old olive trees in southern Salento. 12×4 m pool, 3 bedrooms, 2 bathrooms, up to 6 guests. Minutes from the beaches.",
       },
@@ -226,7 +226,7 @@ export const properties: Property[] = [
           "Cuoco privato (su richiesta)",
         ],
         metaTitle:
-          "Villa Crea — Villa con Piscina Vista Mare a Santa Maria di Leuca, Salento",
+          "Villa Crea: villa con piscina vista mare vicino a Santa Maria di Leuca, Salento",
         metaDescription:
           "Villa di charme progettata da Zanaroli con piscina 15×3 m affacciata sul mare del Salento. 4 camere, 3 bagni, fino a 8 ospiti. Impianto fotovoltaico. A pochi km da Santa Maria di Leuca.",
       },
@@ -271,7 +271,7 @@ export const properties: Property[] = [
           "Private chef (on request)",
         ],
         metaTitle:
-          "Villa Crea — Sea-View Villa with Private Pool near Santa Maria di Leuca, Salento",
+          "Villa Crea: Sea-View Villa with Private Pool near Santa Maria di Leuca, Salento",
         metaDescription:
           "Charming villa designed by Zanaroli with a 15×3 m pool overlooking the Salento sea. 4 bedrooms, 3 bathrooms, up to 8 guests. Photovoltaic system. A few km from Santa Maria di Leuca.",
       },
@@ -329,7 +329,7 @@ export const properties: Property[] = [
         ],
         services: ["Check-in flessibile", "Parcheggio privato (su richiesta)"],
         metaTitle:
-          "Suite Porta Romana — Appartamento con Terrazzo vicino Metro M3, Milano",
+          "Suite Porta Romana: appartamento con terrazzo vicino alla metro M3, Milano",
         metaDescription:
           "Appartamento di design per soggiorni brevi in Porta Romana, Milano. Terrazzo privato, portineria, metro M3 a 3 minuti e Duomo a 3 fermate. Fino a 4 ospiti.",
       },
@@ -357,7 +357,7 @@ export const properties: Property[] = [
         ],
         services: ["Flexible check-in", "Private parking (on request)"],
         metaTitle:
-          "Suite Porta Romana — Apartment with Terrace near M3 Metro, Milan",
+          "Suite Porta Romana: Apartment with Terrace near M3 Metro, Milan",
         metaDescription:
           "Design apartment for short stays in Porta Romana, Milan. Private terrace, concierge, M3 metro 3 minutes away, Duomo 3 stops. Up to 4 guests.",
       },
@@ -413,7 +413,7 @@ export const properties: Property[] = [
           "Biancheria da letto e bagno inclusa",
         ],
         services: ["Check-in flessibile"],
-        metaTitle: "Suite Porta Romana 2 — Appartamento di Design vicino Metro M3, Milano",
+        metaTitle: "Suite Porta Romana 2: appartamento di design vicino alla metro M3, Milano",
         metaDescription:
           "Appartamento di design per soggiorni brevi nel quartiere Porta Romana, Milano. Lavatrice e asciugatrice, aria condizionata, metro M3 a pochi minuti. Fino a 4 ospiti.",
       },
@@ -438,7 +438,7 @@ export const properties: Property[] = [
           "Bed and bath linen included",
         ],
         services: ["Flexible check-in"],
-        metaTitle: "Suite Porta Romana 2 — Design Apartment near M3 Metro, Milan",
+        metaTitle: "Suite Porta Romana 2: Design Apartment near M3 Metro, Milan",
         metaDescription:
           "Design apartment for short stays in the Porta Romana district, Milan. Washer and dryer, air conditioning, M3 metro a few minutes away. Up to 4 guests.",
       },

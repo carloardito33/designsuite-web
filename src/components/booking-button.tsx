@@ -60,7 +60,7 @@ export function BookingButton({
   );
 }
 
-function BookingModal({
+export function BookingModal({
   apartmentId,
   lang,
   labels,

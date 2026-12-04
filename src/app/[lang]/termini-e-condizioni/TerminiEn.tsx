@@ -56,7 +56,7 @@ export function TerminiEn() {
             with guests is handled by Carlo Ardito, also on behalf of the other
             landlord. The landlords carry out the activity on a non-business
             basis, applying the Italian flat-rate tax regime (&quot;cedolare
-            secca&quot;) at 21%.
+            secca&quot;).
           </p>
         </section>
 
@@ -351,28 +351,7 @@ export function TerminiEn() {
 
         <section>
           <h2 className="font-serif text-xl font-light text-[var(--charcoal)] mb-3">
-            14. Alternative dispute resolution
-          </h2>
-          <p>
-            Pursuant to Article 14 of EU Regulation 524/2013, consumers are
-            informed of the possibility of accessing the European ODR (Online
-            Dispute Resolution) platform for the out-of-court resolution of
-            disputes at:{" "}
-            <a
-              href="https://ec.europa.eu/consumers/odr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-2"
-            >
-              ec.europa.eu/consumers/odr
-            </a>
-            .
-          </p>
-        </section>
-
-        <section>
-          <h2 className="font-serif text-xl font-light text-[var(--charcoal)] mb-3">
-            15. Contact
+            14. Contact
           </h2>
           <p>
             For any request relating to these terms or to a booking: email{" "}
@@ -387,7 +366,7 @@ export function TerminiEn() {
         </section>
 
         <p className="text-xs text-[var(--charcoal)]/40 pt-6 border-t border-[var(--border)]">
-          Last updated: May 2026
+          Last updated: November 2026
         </p>
       </div>
     </div>

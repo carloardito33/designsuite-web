@@ -22,6 +22,7 @@ import { PropertyGallery } from "@/components/property-gallery";
 import { BookingButton } from "@/components/booking-button";
 import { isLocale, localizedPath, locales, t, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
+import { pageAlternates } from "@/lib/seo";
 
 type Params = { lang: string; region: string; slug: string };
 type Props = { params: Promise<Params> };
@@ -44,8 +45,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: property.metaTitle,
       description: property.metaDescription,
-      images: [{ url: property.heroImage, width: 1920, height: 800 }],
+      images: [property.heroImage],
     },
+    alternates: pageAlternates(lang, `/${base.region}/${base.slug}`),
   };
 }
 
@@ -185,7 +187,7 @@ export default async function PropertyPage({ params }: Props) {
                   >
                     <Check
                       size={13}
-                      className="text-[var(--warm-brown)] shrink-0"
+                      className="text-[var(--gold-dk)] shrink-0"
                     />
                     {a}
                   </li>
@@ -205,7 +207,7 @@ export default async function PropertyPage({ params }: Props) {
                   >
                     <Check
                       size={13}
-                      className="text-[var(--warm-brown)] shrink-0"
+                      className="text-[var(--gold-dk)] shrink-0"
                     />
                     {s}
                   </li>
@@ -227,13 +229,13 @@ export default async function PropertyPage({ params }: Props) {
                 apartmentId={property.smoobuApartmentId}
                 lang={locale}
                 labels={d.booking}
-                className="flex items-center justify-center gap-2 w-full py-3.5 bg-[var(--warm-brown)] text-white text-sm tracking-widest uppercase hover:bg-[var(--charcoal)] transition-colors"
+                className="flex items-center justify-center gap-2 w-full py-3.5 bg-[var(--warm-brown)] text-[var(--night)] text-sm tracking-widest uppercase hover:bg-[var(--gold-lt)] transition-colors"
               >
                 {d.property.bookOnline}
               </BookingButton>
               <a
                 href={WHATSAPP_URL}
-                className="flex items-center justify-center gap-2 w-full py-3.5 bg-[var(--charcoal)] text-white text-sm tracking-widest uppercase hover:bg-[var(--warm-brown)] transition-colors"
+                className="flex items-center justify-center gap-2 w-full py-3.5 bg-[var(--night)] text-white text-sm tracking-widest uppercase hover:bg-[var(--olive-lt)] transition-colors"
               >
                 <MessageCircle size={15} />
                 {d.property.whatsapp}

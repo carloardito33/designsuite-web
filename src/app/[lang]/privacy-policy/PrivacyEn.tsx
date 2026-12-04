@@ -201,8 +201,12 @@ export function PrivacyEn() {
               <strong>Vercel Inc.</strong> (USA) — Website hosting;
             </li>
             <li>
-              <strong>Google LLC</strong> (USA) — Google Maps and Google Fonts
-              services for displaying the site;
+              <strong>Google Ireland Ltd.</strong>, for Google Analytics (visit
+              statistics, only with your consent: see section 9);
+            </li>
+            <li>
+              <strong>Meta Platforms Ireland Ltd.</strong>, for the Meta pixel
+              (campaign measurement, only with your consent: see section 9);
             </li>
             <li>
               <strong>Booking portals</strong> (Airbnb, Booking.com, VRBO, etc.)
@@ -305,9 +309,9 @@ export function PrivacyEn() {
           </h2>
           <p>
             The site uses technical cookies necessary for its operation and
-            session cookies managed by the integrated services (Smoobu for
-            bookings, Google Maps for maps). These cookies do not require
-            consent.
+            session cookies managed by the integrated booking system (Smoobu).
+            These cookies do not require consent. Maps are plain links to
+            Google Maps, which open outside the site.
           </p>
           <p className="mt-3">
             Only with your consent, given through the banner shown on your
@@ -320,16 +324,20 @@ export function PrivacyEn() {
               form;
             </li>
             <li>
-              <strong>Marketing cookies</strong> from Google Ads (Google Ireland
-              Ltd.) and the Meta pixel (Meta Platforms Ireland Ltd.), to measure
-              the effectiveness of our advertising campaigns and show you
-              relevant ads on Google, Facebook and Instagram.
+              <strong>Marketing cookies</strong> from the Meta pixel (Meta
+              Platforms Ireland Ltd.), to measure the effectiveness of our
+              advertising campaigns and show you relevant ads on Facebook and
+              Instagram.
             </li>
           </ul>
           <p className="mt-3">
-            Without consent these tools are not loaded. You can accept, reject
-            or change your choice at any time via the &quot;Cookie
-            preferences&quot; link at the bottom of every page. Data collected
+            Without consent these tools are not loaded. From the banner you can
+            accept all, reject all or choose by category (statistics,
+            marketing); closing the banner with the X counts as a rejection.
+            Your choice is remembered in your browser for 6 months, after
+            which the banner is shown again. You can change it at any time via
+            the &quot;Cookie preferences&quot; link at the bottom of every
+            page. Data collected
             by Google and Meta may be transferred to the United States under
             the EU-U.S. Data Privacy Framework; for details and retention
             periods please refer to the privacy notices of{" "}
@@ -379,7 +387,7 @@ export function PrivacyEn() {
         </section>
 
         <p className="text-xs text-[var(--charcoal)]/40 pt-6 border-t border-[var(--border)]">
-          Last updated: May 2026
+          Last updated: November 2026
         </p>
       </div>
     </div>

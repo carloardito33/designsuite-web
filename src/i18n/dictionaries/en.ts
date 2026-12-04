@@ -3,7 +3,7 @@ export const en = {
   switchLanguage: "Switch language",
 
   meta: {
-    siteTitleDefault: "Designsuite — Design Rentals in Milan and Salento",
+    siteTitleDefault: "Designsuite: Design Rentals in Milan and Salento",
     siteTitleTemplate: "%s | Designsuite",
     siteDescription:
       "Villas with pools in Salento and design apartments in Milan. Four hand-picked properties for a stay you won’t forget.",
@@ -38,7 +38,7 @@ export const en = {
     { strong: "Airbnb Superhost", span: "Certified" },
     { strong: "4 residences", span: "Milan and Salento" },
     { strong: "Flexible check-in", span: "Always available" },
-    { strong: "Booking Award", span: "Outstanding hospitality" },
+    { strong: "Booking.com Award", span: "Outstanding hospitality" },
   ],
 
   residences: {
@@ -99,10 +99,10 @@ export const en = {
     services: "Services",
     bookTitle: "Book or request availability",
     bookBody:
-      "Book online with no fees and instant confirmation, or message us on WhatsApp for a tailored reply.",
+      "Book online with instant confirmation, or message us on WhatsApp for a tailored reply.",
     bookOnline: "Book online",
     whatsapp: "WhatsApp",
-    bookNote: "Direct booking available with no commission.",
+    bookNote: "Direct booking, no commission.",
     gallery: "Gallery",
     video: "Video tour",
     backSalento: "All properties in Salento",
@@ -117,8 +117,16 @@ export const en = {
 
   prenota: {
     eyebrow: "Book your residence",
-    title: "Check availability",
-    body: "Pick your dates and book directly. No fees, instant confirmation.",
+    title: "Choose your home",
+    body: "Scroll through the residences and pick the one for you: the form with dates, guests and price will open. Direct booking, no commission, instant confirmation.",
+    choose: "Book this home",
+    details: "View details",
+    guests: "Up to {n} guests",
+    priceFrom: "from €{n}",
+    perNight: "per night",
+    prev: "Previous home",
+    next: "Next home",
+    listLabel: "The residences",
   },
 
   galleryUi: {
@@ -144,11 +152,24 @@ export const en = {
   },
 
   cookies: {
-    text: "We use technical cookies needed for the site and, only with your consent, statistics (Google Analytics) and marketing cookies (Google Ads, Meta) to understand how the site is used and show you relevant ads. You can change your mind at any time via \"Cookie preferences\" at the bottom of the page.",
+    title: "Cookie preferences",
+    text: "We use technical cookies needed for the site and, only with your consent, statistics (Google Analytics) and marketing tools (Meta pixel). You can accept them, reject them or choose by category, and change your mind at any time via \"Cookie preferences\" at the bottom of the page.",
     accept: "Accept all",
     reject: "Necessary only",
+    customize: "Customise",
+    save: "Save preferences",
     policy: "Privacy notice",
     close: "Close and reject",
+    closeOnly: "Close",
+    necessaryTitle: "Necessary",
+    necessaryDesc:
+      "Needed for the site and the booking tool to work. Always on.",
+    statsTitle: "Statistics",
+    statsDesc:
+      "Google Analytics, to measure visits and pages viewed in aggregate form.",
+    marketingTitle: "Marketing",
+    marketingDesc:
+      "Meta pixel, to measure our campaigns and show you relevant ads on Facebook and Instagram.",
   },
 
   guestInfo: {

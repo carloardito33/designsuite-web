@@ -204,8 +204,13 @@ export function PrivacyIt() {
               <strong>Vercel Inc.</strong> (USA) — Hosting del sito web;
             </li>
             <li>
-              <strong>Google LLC</strong> (USA) — Servizi Google Maps e Google
-              Fonts per la visualizzazione del sito;
+              <strong>Google Ireland Ltd.</strong>, per Google Analytics
+              (statistiche di visita, solo con il tuo consenso: vedi punto 9);
+            </li>
+            <li>
+              <strong>Meta Platforms Ireland Ltd.</strong>, per il pixel di
+              Meta (misurazione delle campagne, solo con il tuo consenso: vedi
+              punto 9);
             </li>
             <li>
               <strong>Portali di prenotazione</strong> (Airbnb, Booking.com,
@@ -310,9 +315,9 @@ export function PrivacyIt() {
           </h2>
           <p>
             Il sito utilizza cookie tecnici necessari al suo funzionamento e
-            cookie di sessione gestiti dai servizi integrati (Smoobu per la
-            prenotazione, Google Maps per le mappe). Questi cookie non
-            richiedono il consenso.
+            cookie di sessione gestiti dal sistema di prenotazione integrato
+            (Smoobu). Questi cookie non richiedono il consenso. Le mappe sono
+            semplici collegamenti a Google Maps, che si aprono fuori dal sito.
           </p>
           <p className="mt-3">
             Solo con il tuo consenso, espresso tramite il banner che compare
@@ -325,17 +330,20 @@ export function PrivacyIt() {
               pagine consultate;
             </li>
             <li>
-              <strong>Cookie di marketing</strong> di Google Ads (Google Ireland
-              Ltd.) e del pixel di Meta (Meta Platforms Ireland Ltd.), per
-              misurare l&apos;efficacia delle nostre campagne pubblicitarie e
-              mostrarti annunci pertinenti su Google, Facebook e Instagram.
+              <strong>Cookie di marketing</strong> del pixel di Meta (Meta
+              Platforms Ireland Ltd.), per misurare l&apos;efficacia delle
+              nostre campagne pubblicitarie e mostrarti annunci pertinenti su
+              Facebook e Instagram.
             </li>
           </ul>
           <p className="mt-3">
-            Senza consenso questi strumenti non vengono caricati. Puoi
-            accettare, rifiutare o modificare la tua scelta in qualsiasi
-            momento tramite il link &quot;Preferenze cookie&quot; in fondo a
-            ogni pagina. I dati raccolti da Google e Meta possono essere
+            Senza consenso questi strumenti non vengono caricati. Dal banner
+            puoi accettare tutto, rifiutare tutto o scegliere per singola
+            categoria (statistiche, marketing); chiudere il banner con la X
+            equivale a rifiutare. La scelta viene ricordata nel tuo browser
+            per 6 mesi, poi il banner viene riproposto. Puoi modificarla in
+            qualsiasi momento tramite il link &quot;Preferenze cookie&quot;
+            in fondo a ogni pagina. I dati raccolti da Google e Meta possono essere
             trasferiti negli Stati Uniti sulla base dell&apos;EU-U.S. Data
             Privacy Framework; per i dettagli e i tempi di conservazione si
             rimanda alle informative di{" "}
@@ -387,7 +395,7 @@ export function PrivacyIt() {
         </section>
 
         <p className="text-xs text-[var(--charcoal)]/40 pt-6 border-t border-[var(--border)]">
-          Ultimo aggiornamento: maggio 2026
+          Ultimo aggiornamento: novembre 2026
         </p>
       </div>
     </div>

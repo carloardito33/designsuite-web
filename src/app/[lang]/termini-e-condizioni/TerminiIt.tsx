@@ -56,7 +56,7 @@ export function TerminiIt() {
             rapporti con gli ospiti è curata da Carlo Ardito anche per conto
             dell&apos;altra locatrice. I locatori esercitano l&apos;attività in
             forma non imprenditoriale, con applicazione del regime della cedolare
-            secca al 21%.
+            secca.
           </p>
         </section>
 
@@ -358,28 +358,7 @@ export function TerminiIt() {
 
         <section>
           <h2 className="font-serif text-xl font-light text-[var(--charcoal)] mb-3">
-            14. Risoluzione alternativa delle controversie
-          </h2>
-          <p>
-            Ai sensi dell&apos;art. 14 del Regolamento UE 524/2013, si informano
-            i consumatori della possibilità di accedere alla piattaforma europea
-            ODR (Online Dispute Resolution) per la risoluzione extragiudiziale
-            delle controversie all&apos;indirizzo:{" "}
-            <a
-              href="https://ec.europa.eu/consumers/odr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-2"
-            >
-              ec.europa.eu/consumers/odr
-            </a>
-            .
-          </p>
-        </section>
-
-        <section>
-          <h2 className="font-serif text-xl font-light text-[var(--charcoal)] mb-3">
-            15. Contatti
+            14. Contatti
           </h2>
           <p>
             Per qualsiasi richiesta relativa alle presenti condizioni o alla
@@ -396,7 +375,7 @@ export function TerminiIt() {
         </section>
 
         <p className="text-xs text-[var(--charcoal)]/40 pt-6 border-t border-[var(--border)]">
-          Ultimo aggiornamento: maggio 2026
+          Ultimo aggiornamento: novembre 2026
         </p>
       </div>
     </div>

@@ -3,7 +3,7 @@ export const it = {
   switchLanguage: "Cambia lingua",
 
   meta: {
-    siteTitleDefault: "Designsuite — Affitti di Design a Milano e in Salento",
+    siteTitleDefault: "Designsuite: affitti di design a Milano e in Salento",
     siteTitleTemplate: "%s | Designsuite",
     siteDescription:
       "Ville con piscina in Salento e appartamenti di design a Milano. Quattro proprietà selezionate per un soggiorno che non dimenticherai.",
@@ -38,7 +38,7 @@ export const it = {
     { strong: "Airbnb Superhost", span: "Certificato" },
     { strong: "4 residenze", span: "Milano e Salento" },
     { strong: "Check-in flessibile", span: "Sempre disponibili" },
-    { strong: "Booking Award", span: "Ospitalità eccellente" },
+    { strong: "Booking.com Award", span: "Ospitalità eccellente" },
   ],
 
   residences: {
@@ -99,10 +99,10 @@ export const it = {
     services: "Servizi",
     bookTitle: "Prenota o richiedi disponibilità",
     bookBody:
-      "Prenota online senza commissioni con conferma immediata, oppure scrivici su WhatsApp per una risposta personalizzata.",
+      "Prenota online con conferma immediata, oppure scrivici su WhatsApp per una risposta personalizzata.",
     bookOnline: "Prenota online",
     whatsapp: "WhatsApp",
-    bookNote: "Prenotazione diretta disponibile senza commissioni.",
+    bookNote: "Prenotazione diretta, senza commissioni.",
     gallery: "Galleria",
     video: "Il video",
     backSalento: "Tutte le proprietà in Salento",
@@ -117,8 +117,16 @@ export const it = {
 
   prenota: {
     eyebrow: "Prenota la tua residenza",
-    title: "Verifica disponibilità",
-    body: "Seleziona le date e prenota direttamente. Nessuna commissione, conferma immediata.",
+    title: "Scegli la casa",
+    body: "Scorri le residenze e scegli quella che fa per te: si aprirà il modulo con date, ospiti e prezzo. Prenotazione diretta, senza commissioni, con conferma immediata.",
+    choose: "Prenota questa casa",
+    details: "Vedi la scheda",
+    guests: "Fino a {n} ospiti",
+    priceFrom: "da €{n}",
+    perNight: "a notte",
+    prev: "Casa precedente",
+    next: "Casa successiva",
+    listLabel: "Le residenze",
   },
 
   galleryUi: {
@@ -144,11 +152,24 @@ export const it = {
   },
 
   cookies: {
-    text: "Usiamo cookie tecnici necessari al sito e, solo con il tuo consenso, cookie di statistica (Google Analytics) e di marketing (Google Ads, Meta) per capire come viene usato il sito e mostrarti annunci pertinenti. Puoi cambiare idea in qualsiasi momento da \"Preferenze cookie\" in fondo alla pagina.",
+    title: "Preferenze cookie",
+    text: "Usiamo cookie tecnici necessari al sito e, solo con il tuo consenso, strumenti di statistica (Google Analytics) e di marketing (pixel di Meta). Puoi accettarli, rifiutarli o scegliere per categoria, e cambiare idea in qualsiasi momento da \"Preferenze cookie\" in fondo alla pagina.",
     accept: "Accetta tutti",
     reject: "Solo necessari",
+    customize: "Personalizza",
+    save: "Salva preferenze",
     policy: "Informativa",
     close: "Chiudi e rifiuta",
+    closeOnly: "Chiudi",
+    necessaryTitle: "Necessari",
+    necessaryDesc:
+      "Servono al funzionamento del sito e della prenotazione. Sempre attivi.",
+    statsTitle: "Statistiche",
+    statsDesc:
+      "Google Analytics, per misurare in forma aggregata visite e pagine consultate.",
+    marketingTitle: "Marketing",
+    marketingDesc:
+      "Pixel di Meta, per misurare le campagne e mostrarti annunci pertinenti su Facebook e Instagram.",
   },
 
   guestInfo: {

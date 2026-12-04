@@ -45,7 +45,7 @@ export function Footer({
           <div>
             <p className="footer-contact-label">{dict.social}</p>
             <a
-              href="https://www.instagram.com/designsuite.it/?hl=it"
+              href="https://www.instagram.com/designsuite.it/"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-contact-value"

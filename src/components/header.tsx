@@ -64,9 +64,9 @@ export function Header({
           </li>
         ))}
         <li>
-          <a href={`${home}#residenze`} className="nav-cta">
+          <Link href={localizedPath(lang, "/prenota")} className="nav-cta">
             {nav.book}
-          </a>
+          </Link>
         </li>
         <li className="nav-locale">
           <LocaleSwitch current={lang} label={switchLabel} />

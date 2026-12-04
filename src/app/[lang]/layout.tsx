@@ -6,6 +6,7 @@ import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { CookieConsent } from "@/components/cookie-consent";
 import { hasTracking } from "@/lib/tracking";
+import { SITE_URL } from "@/lib/seo";
 import { isLocale, locales, localizedPath, type Locale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionaries";
 
@@ -29,7 +30,7 @@ export async function generateMetadata({
   if (!isLocale(lang)) return {};
   const dict = getDictionary(lang);
   return {
-    metadataBase: new URL("https://designsuite.it"),
+    metadataBase: new URL(SITE_URL),
     title: {
       default: dict.meta.siteTitleDefault,
       template: dict.meta.siteTitleTemplate,
@@ -37,12 +38,6 @@ export async function generateMetadata({
     description: dict.meta.siteDescription,
     verification: {
       google: "XsBuaP9ogFvCEXTpwXm9Qh7xWJQR-_kir1FZm-XOJMo",
-    },
-    alternates: {
-      languages: {
-        it: "/",
-        en: "/en",
-      },
     },
   };
 }

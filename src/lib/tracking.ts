@@ -7,7 +7,9 @@
  * - googleAdsId: Google Ads, formato "AW-XXXXXXXXXX"
  * - metaPixelId: pixel/dataset di Meta, solo cifre
  *
- * Quando si attivano, aggiornare anche la sezione 9 (Cookie) della Privacy Policy.
+ * Quando si attivano o si tolgono strumenti, aggiornare anche la sezione 9
+ * (Cookie) e l'elenco dei destinatari della Privacy Policy, e i testi del
+ * banner in src/i18n/dictionaries (voci "cookies").
  */
 export const TRACKING = {
   gaId: "G-YQG9D8JX3Z",
@@ -20,4 +22,6 @@ export const hasTracking = Boolean(
 );
 
 export const CONSENT_KEY = "ds-cookie-consent";
+/** Dopo questo periodo la scelta scade e il banner viene riproposto. */
+export const CONSENT_MAX_AGE_DAYS = 183;
 export const CONSENT_EVENT = "ds-cookie-preferences";

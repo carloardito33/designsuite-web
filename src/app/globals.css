@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
 :root {
-  --pearl: #F0EEEA;
-  --ivory: #E4E2DC;
-  --stone: #A99E8C;
-  --gold: #B8860B;
-  --gold-lt: #d4a020;
-  --gold-dk: #8a6408;
-  --olive: #6B6B1A;
-  --olive-lt: #8a8a30;
-  --night: #1e1e08;
-  --night-2: #2c2c10;
-  --ocra: #e3cda4;
-  --earth: #d4c9b3;
+  --pearl: #FFFFFF;
+  --ivory: #E3DCCC;
+  --stone: #A79F8C;
+  --gold: #F0B243;
+  --gold-lt: #F5C670;
+  --gold-dk: #7A520C;
+  --olive: #293E2D;
+  --olive-lt: #3E5A43;
+  --night: #293E2D;
+  --night-2: #213326;
+  --ocra: #E3DCCC;
+  --earth: #E3DCCC;
 
-  --text: #1e1c14;
-  --text-mid: rgba(30, 28, 20, 0.78);
-  --text-low: rgba(30, 28, 20, 0.5);
-  --border: rgba(30, 28, 20, 0.13);
-  --border-md: rgba(30, 28, 20, 0.22);
+  --text: #1C2A1F;
+  --text-mid: rgba(28, 42, 31, 0.78);
+  --text-low: rgba(28, 42, 31, 0.5);
+  --border: rgba(28, 42, 31, 0.13);
+  --border-md: rgba(28, 42, 31, 0.22);
 
   --charcoal: var(--text);
   --beige: var(--ivory);
@@ -78,7 +78,7 @@ nav#navbar {
   transition: background 0.4s, padding 0.4s;
 }
 nav#navbar.scrolled {
-  background: rgba(240, 238, 234, 0.97);
+  background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(10px);
   padding: 12px 56px;
   border-bottom: 0.5px solid var(--border-md);
@@ -118,7 +118,7 @@ nav#navbar.scrolled .nav-logo-text {
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(240, 238, 234, 0.85);
+  color: rgba(255, 255, 255, 0.85);
   text-decoration: none;
   transition: color 0.2s;
   font-weight: 300;
@@ -137,7 +137,7 @@ nav#navbar.scrolled .nav-links a:hover {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   background: var(--gold);
-  color: var(--pearl);
+  color: var(--night);
   padding: 10px 22px;
   text-decoration: none;
   transition: background 0.2s;
@@ -148,7 +148,7 @@ nav#navbar.scrolled .nav-links a:hover {
 }
 nav#navbar.scrolled .nav-cta,
 nav#navbar.scrolled .nav-cta:hover {
-  color: var(--pearl);
+  color: var(--night);
 }
 
 /* HERO */
@@ -165,8 +165,8 @@ nav#navbar.scrolled .nav-cta:hover {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(to bottom, rgba(30, 30, 8, 0.25) 0%, rgba(30, 30, 8, 0.05) 40%, rgba(30, 30, 8, 0.9) 100%),
-    linear-gradient(135deg, #1a1a06 0%, #282808 35%, #303010 65%, #1a1a06 100%);
+    linear-gradient(to bottom, rgba(41, 62, 45, 0.25) 0%, rgba(41, 62, 45, 0.05) 40%, rgba(41, 62, 45, 0.9) 100%),
+    linear-gradient(135deg, #1F3023 0%, #293E2D 35%, #304836 65%, #1F3023 100%);
   z-index: 0;
 }
 .hero-content {
@@ -218,7 +218,7 @@ nav#navbar.scrolled .nav-cta:hover {
 .hero-sub {
   font-size: 15px;
   letter-spacing: 0.05em;
-  color: rgba(240, 238, 234, 0.82);
+  color: rgba(255, 255, 255, 0.82);
   line-height: 1.9;
   max-width: 500px;
   margin-bottom: 42px;
@@ -247,7 +247,7 @@ nav#navbar.scrolled .nav-cta:hover {
 }
 .btn-gold {
   background: var(--gold);
-  color: var(--pearl);
+  color: var(--night);
   font-size: 11px;
   font-weight: 400;
   letter-spacing: 0.18em;
@@ -287,7 +287,7 @@ nav#navbar.scrolled .nav-cta:hover {
 .trust-icon svg {
   width: 16px;
   height: 16px;
-  fill: var(--gold);
+  fill: var(--night);
 }
 .trust-text strong {
   display: block;
@@ -433,26 +433,26 @@ nav#navbar.scrolled .nav-cta:hover {
   filter: grayscale(85%) brightness(0.72);
 }
 .salento-1 {
-  background: linear-gradient(140deg, #0e1808 0%, #1a2e12 40%, #263818 70%, #2e2a0e 100%);
+  background: linear-gradient(140deg, #1A281D 0%, #24372A 40%, #293E2D 70%, #304836 100%);
 }
 .salento-2 {
-  background: linear-gradient(160deg, #141202 0%, #261e0c 40%, #1c200e 70%, #0c1206 100%);
+  background: linear-gradient(160deg, #1A281D 0%, #293E2D 40%, #24372A 70%, #16221A 100%);
 }
 .milano-1 {
-  background: linear-gradient(160deg, #1c1c28 0%, #28283c 55%, #1a1a22 100%);
+  background: linear-gradient(160deg, #1F3023 0%, #304836 55%, #1A281D 100%);
 }
 .milano-2 {
-  background: linear-gradient(200deg, #20202e 0%, #2c2c3e 55%, #181820 100%);
+  background: linear-gradient(200deg, #24372A 0%, #304836 55%, #1A281D 100%);
 }
 .card-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(15, 12, 2, 0.78) 0%, rgba(15, 12, 2, 0.4) 35%, rgba(15, 12, 2, 0.08) 70%, transparent 100%);
+  background: linear-gradient(to top, rgba(22, 34, 25, 0.78) 0%, rgba(22, 34, 25, 0.4) 35%, rgba(22, 34, 25, 0.08) 70%, transparent 100%);
   transition: background 0.45s ease;
   pointer-events: none;
 }
 .card:hover .card-overlay {
-  background: linear-gradient(to top, rgba(15, 12, 2, 0.96) 0%, rgba(15, 12, 2, 0.78) 35%, rgba(15, 12, 2, 0.5) 65%, rgba(15, 12, 2, 0.3) 100%);
+  background: linear-gradient(to top, rgba(22, 34, 25, 0.96) 0%, rgba(22, 34, 25, 0.78) 35%, rgba(22, 34, 25, 0.5) 65%, rgba(22, 34, 25, 0.3) 100%);
 }
 .card-body {
   position: absolute;
@@ -493,8 +493,8 @@ nav#navbar.scrolled .nav-cta:hover {
   font-size: 9px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(240, 238, 234, 0.85);
-  border: 0.5px solid rgba(240, 238, 234, 0.32);
+  color: rgba(255, 255, 255, 0.85);
+  border: 0.5px solid rgba(255, 255, 255, 0.32);
   padding: 4px 9px;
   font-weight: 300;
 }
@@ -511,7 +511,7 @@ nav#navbar.scrolled .nav-cta:hover {
 }
 .card-price span {
   font-size: 9px;
-  color: rgba(240, 238, 234, 0.7);
+  color: rgba(255, 255, 255, 0.7);
   letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 300;
@@ -524,8 +524,8 @@ nav#navbar.scrolled .nav-cta:hover {
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--pearl);
-  background: rgba(184, 134, 11, 0.55);
-  border: 0.5px solid rgba(184, 134, 11, 0.8);
+  background: rgba(240, 178, 67, 0.55);
+  border: 0.5px solid rgba(240, 178, 67, 0.8);
   padding: 7px 14px;
   text-decoration: none;
   opacity: 0;
@@ -559,7 +559,7 @@ nav#navbar.scrolled .nav-cta:hover {
 .why-number {
   font-size: 48px;
   font-weight: 200;
-  color: var(--gold);
+  color: var(--night);
   line-height: 1;
   margin-bottom: 12px;
   letter-spacing: 0.04em;
@@ -615,7 +615,7 @@ footer#contatti {
 .footer-tagline {
   font-size: 13px;
   font-weight: 300;
-  color: rgba(240, 238, 234, 0.78);
+  color: rgba(255, 255, 255, 0.78);
   letter-spacing: 0.1em;
   font-style: italic;
   margin-top: 4px;
@@ -656,12 +656,12 @@ footer#contatti {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   padding: 8px 16px;
-  border: 0.5px solid rgba(184, 134, 11, 0.5);
+  border: 0.5px solid rgba(240, 178, 67, 0.5);
   color: var(--gold-lt);
   font-weight: 300;
 }
 .footer-bottom {
-  border-top: 0.5px solid rgba(240, 238, 234, 0.22);
+  border-top: 0.5px solid rgba(255, 255, 255, 0.22);
   padding-top: 24px;
   display: flex;
   justify-content: space-between;
@@ -671,7 +671,7 @@ footer#contatti {
 }
 .footer-bottom p {
   font-size: 11px;
-  color: rgba(240, 238, 234, 0.72);
+  color: rgba(255, 255, 255, 0.72);
   letter-spacing: 0.1em;
   font-weight: 300;
 }
@@ -681,7 +681,7 @@ footer#contatti {
 }
 .footer-links a {
   font-size: 11px;
-  color: rgba(240, 238, 234, 0.72);
+  color: rgba(255, 255, 255, 0.72);
   letter-spacing: 0.1em;
   text-decoration: none;
   font-weight: 300;
