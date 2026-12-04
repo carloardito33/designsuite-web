@@ -8,6 +8,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     "/",
     "/prenota",
+    "/salento",
+    "/milano",
     ...properties.map((p) => `/${p.region}/${p.slug}`),
     "/privacy-policy",
     "/termini-e-condizioni",
@@ -19,7 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     return {
       url: it,
       changeFrequency: isProperty ? "weekly" : "monthly",
-      priority: path === "/" ? 1 : isProperty ? 0.9 : 0.3,
+      priority: path === "/" ? 1 : isProperty ? 0.9 : path === "/salento" || path === "/milano" ? 0.8 : 0.3,
       alternates: { languages: { it, en } },
     };
   });

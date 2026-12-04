@@ -96,6 +96,32 @@ export const it = {
     whatsapp: "WhatsApp",
   },
 
+  regionPage: {
+    salento: {
+      name: "Salento",
+      eyebrow: "2 ville con piscina · Capo di Leuca",
+      intro:
+        "Il mare, gli ulivi, il silenzio. Due ville progettate da architetti nel sud del Salento, a pochi minuti dalle spiagge e da Santa Maria di Leuca.",
+      metaTitle: "Ville con piscina nel Salento, vicino a Santa Maria di Leuca",
+      metaDescription:
+        "Villa Crea e Bosco degli Ulivi: due ville di design con piscina privata nel sud del Salento, da 6 a 8 ospiti. Prenotazione diretta senza commissioni.",
+    },
+    milano: {
+      name: "Milano",
+      eyebrow: "2 suite di design · Porta Romana",
+      intro:
+        "Design, cultura e gastronomia. Due appartamenti ristrutturati da architetto a Porta Romana, a pochi minuti a piedi dalla metro M3.",
+      metaTitle: "Appartamenti di design a Milano, Porta Romana",
+      metaDescription:
+        "Suite Porta Romana e Suite Porta Romana 2: appartamenti di design a Milano vicino alla metro M3, fino a 4 ospiti. Prenotazione diretta senza commissioni.",
+    },
+    discover: "Scopri la casa",
+    book: "Prenota",
+    minStay: "Soggiorno minimo {n} notti",
+    alsoSalento: "Scopri anche le ville nel Salento",
+    alsoMilano: "Scopri anche le suite a Milano",
+  },
+
   why: [
     {
       number: "4.9",

@@ -39,8 +39,8 @@ export function Header({
   const showSolid = !isHome || scrolled;
 
   const links = [
-    { href: `${home}#milano`, label: nav.milano },
-    { href: `${home}#salento`, label: nav.salento },
+    { href: localizedPath(lang, "/milano"), label: nav.milano },
+    { href: localizedPath(lang, "/salento"), label: nav.salento },
     { href: `${home}#contatti`, label: nav.contatti },
   ];
 
