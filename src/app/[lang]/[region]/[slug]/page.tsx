@@ -90,9 +90,7 @@ export default async function PropertyPage({ params }: Props) {
 
   const backLabel =
     property.region === "salento" ? d.property.backSalento : d.property.backMilano;
-  const backHref =
-    localizedPath(locale, "/") +
-    (property.region === "salento" ? "#salento" : "#milano");
+  const backHref = localizedPath(locale, `/${property.region}`);
 
   const siteUrl = "https://www.designsuite.it";
   const pageUrl = siteUrl + localizedPath(locale, `/${property.region}/${property.slug}`);

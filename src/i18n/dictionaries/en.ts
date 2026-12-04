@@ -96,6 +96,32 @@ export const en = {
     whatsapp: "WhatsApp",
   },
 
+  regionPage: {
+    salento: {
+      name: "Salento",
+      eyebrow: "2 villas with pools · Capo di Leuca",
+      intro:
+        "The sea, the olive groves, the silence. Two architect-designed villas in southern Salento, minutes from the beaches and from Santa Maria di Leuca.",
+      metaTitle: "Villas with Private Pools in Salento, near Santa Maria di Leuca",
+      metaDescription:
+        "Villa Crea and Bosco degli Ulivi: two design villas with private pools in southern Salento, for 6 to 8 guests. Direct booking, no commission.",
+    },
+    milano: {
+      name: "Milan",
+      eyebrow: "2 design suites · Porta Romana",
+      intro:
+        "Design, culture and food. Two architect-renovated apartments in Porta Romana, a few minutes' walk from the M3 metro.",
+      metaTitle: "Design Apartments in Milan, Porta Romana",
+      metaDescription:
+        "Suite Porta Romana and Suite Porta Romana 2: design apartments in Milan near the M3 metro, up to 4 guests. Direct booking, no commission.",
+    },
+    discover: "View the home",
+    book: "Book",
+    minStay: "Minimum stay {n} nights",
+    alsoSalento: "Discover our villas in Salento",
+    alsoMilano: "Discover our suites in Milan",
+  },
+
   why: [
     {
       number: "4.9",

@@ -94,7 +94,7 @@ export default async function Home({
             <a
               key={dest.id}
               id={dest.id}
-              href={`#case-${dest.id}`}
+              href={localizedPath(lang, `/${dest.id}`)}
               className="relative h-[340px] md:h-[460px] rounded-[20px] overflow-hidden flex items-end group scroll-mt-24"
             >
               <Image
