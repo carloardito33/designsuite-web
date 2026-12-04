@@ -65,6 +65,37 @@ export const en = {
     perNight: "per night",
   },
 
+  home: {
+    eyebrow: "Milan · Salento",
+    titleLine1: "When design",
+    titleLine2: "becomes home.",
+    subtitle:
+      "Two villas with pools in Salento and two design suites in Milan, curated down to the last detail.",
+    ctaBook: "Book",
+    ctaDiscover: "Discover the residences",
+    rating: "4.9 / 5",
+    ratingNote: "over 200 reviews",
+    ratingBadges: "Airbnb Superhost · Booking.com Award",
+    destTitle: "Where would you like to go?",
+    destBody:
+      "The sea and olive groves of Capo di Leuca, or the heart of Milan a short walk from the metro.",
+    destSalento: "2 villas with pools · from €{p}",
+    destMilano: "2 suites in Porta Romana · from €{p}",
+    resTitle: "The residences",
+    guests: "{n} guests",
+    bedroomOne: "1 bedroom",
+    bedroomMany: "{n} bedrooms",
+    whyTitle: "Why book with us",
+    why: [
+      { title: "No commission", desc: "Book directly with us, with instant confirmation." },
+      { title: "Flexible check-in", desc: "At all four residences, in Milan and in Salento." },
+      { title: "24-hour assistance", desc: "Always available, before, during and after your stay." },
+    ],
+    ctaTitle: "Ready to go?",
+    ctaBody: "Choose your home and dates, or message us for a tailored request.",
+    whatsapp: "WhatsApp",
+  },
+
   why: [
     {
       number: "4.9",
@@ -89,6 +120,29 @@ export const en = {
   ],
 
   property: {
+    readMore: "Read more",
+    readLess: "Show less",
+    highlights: "Highlights",
+    allAmenities: "All {n} amenities",
+    lessAmenities: "Show less",
+    knowTitle: "Good to know",
+    checkIn: "Check-in",
+    checkInValue: "from 4:00 pm",
+    checkOut: "Check-out",
+    checkOutValue: "by 10:00 am",
+    minStay: "Minimum stay",
+    nights: "{n} nights",
+    pets: "Pets",
+    petsValue: "not allowed",
+    where: "Location",
+    openMaps: "Open in Google Maps",
+    viewPhotos: "View all {n} photos",
+    checkDates: "Check dates",
+    priceFrom: "from €{n}",
+    perNight: "per night",
+    factGuests: "guests",
+    factBedrooms: "bedrooms",
+    factBathrooms: "bathrooms",
     guests: "{n} guests",
     bedroomOne: "bedroom",
     bedroomMany: "bedrooms",
@@ -136,6 +190,8 @@ export const en = {
     closeGallery: "Close gallery",
     prevPhoto: "Previous photo",
     nextPhoto: "Next photo",
+    showAll: "View all {n} photos",
+    more: "+{n} photos",
   },
 
   footer: {

@@ -2,8 +2,9 @@
 
 import Image from "next/image";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, LayoutGrid, X } from "lucide-react";
 import { t } from "@/i18n/config";
+import { OPEN_GALLERY_EVENT } from "./property-extras";
 
 const AUTOPLAY_MS = 3500;
 const FADE_MS = 700;
@@ -15,17 +16,29 @@ export type GalleryLabels = {
   closeGallery: string;
   prevPhoto: string;
   nextPhoto: string;
+  showAll: string;
+  more: string;
 };
 
 export function PropertyGallery({
   images,
   name,
   labels,
+  coverImage,
 }: {
   images: string[];
   name: string;
   labels: GalleryLabels;
+  /** Foto di apertura della pagina: non la ripeto come foto grande del mosaico. */
+  coverImage?: string;
 }) {
+  const norm = (u: string) => decodeURIComponent(u);
+  const mosaic = images
+    .map((src, i) => ({ src, i }))
+    .filter(({ src }) => !coverImage || norm(src) !== norm(coverImage))
+    .slice(0, 5);
+  const remaining = images.length - mosaic.length;
+
   const [index, setIndex] = useState<number | null>(null);
   // previous frame held during crossfade so the outgoing image stays visible
   const [outgoing, setOutgoing] = useState<{ src: string; key: number } | null>(
@@ -73,6 +86,13 @@ export function PropertyGallery({
     };
   }, [outgoing]);
 
+  // apertura dalla scheda (pulsante "Vedi le foto" nell'immagine di apertura)
+  useEffect(() => {
+    const open = () => transitionTo(0);
+    window.addEventListener(OPEN_GALLERY_EVENT, open);
+    return () => window.removeEventListener(OPEN_GALLERY_EVENT, open);
+  }, [transitionTo]);
+
   // keyboard + body scroll lock
   useEffect(() => {
     if (index === null) return;
@@ -98,24 +118,50 @@ export function PropertyGallery({
 
   return (
     <>
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 md:gap-3">
-        {images.map((src, i) => (
+      {/* Mosaico: una foto grande e quattro piccole; l'ultima apre tutte le foto. */}
+      <div className="grid grid-cols-2 md:grid-cols-4 md:grid-rows-2 gap-2 md:gap-2.5 rounded-2xl overflow-hidden md:h-[520px]">
+        {mosaic.map(({ src, i }, pos) => {
+          const isLast = pos === mosaic.length - 1 && remaining > 0;
+          return (
+            <button
+              type="button"
+              key={src}
+              onClick={() => transitionTo(i)}
+              className={`relative overflow-hidden bg-[var(--ivory)] cursor-pointer group block ${
+                pos === 0
+                  ? "col-span-2 aspect-[4/3] md:aspect-auto md:row-span-2"
+                  : "aspect-square md:aspect-auto"
+              }`}
+            >
+              <Image
+                src={src}
+                alt={t(labels.photoAlt, { name, n: i + 1 })}
+                fill
+                priority={pos === 0}
+                sizes={pos === 0 ? "(max-width: 768px) 100vw, 50vw" : "(max-width: 768px) 50vw, 25vw"}
+                className="object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+              {isLast && (
+                <span className="absolute inset-0 flex items-center justify-center bg-[rgba(22,34,25,0.55)] text-white text-lg md:text-xl font-light tracking-wider">
+                  {t(labels.more, { n: remaining })}
+                </span>
+              )}
+            </button>
+          );
+        })}
+      </div>
+      {images.length > mosaic.length && (
+        <div className="flex justify-end mt-5">
           <button
             type="button"
-            key={src}
-            onClick={() => transitionTo(i)}
-            className="relative aspect-[4/3] overflow-hidden bg-[var(--ivory)] cursor-pointer group block"
+            onClick={() => transitionTo(0)}
+            className="flex items-center gap-2.5 border border-[var(--night)] text-[var(--night)] rounded-full px-6 py-3 text-xs tracking-[0.16em] uppercase hover:bg-[var(--night)] hover:text-white transition-colors"
           >
-            <Image
-              src={src}
-              alt={t(labels.photoAlt, { name, n: i + 1 })}
-              fill
-              sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
-              className="object-cover transition-transform duration-500 group-hover:scale-105"
-            />
+            <LayoutGrid size={15} />
+            {t(labels.showAll, { n: images.length })}
           </button>
-        ))}
-      </div>
+        </div>
+      )}
 
       {index !== null && (
         <div

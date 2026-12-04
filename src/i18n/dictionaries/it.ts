@@ -65,6 +65,37 @@ export const it = {
     perNight: "a notte",
   },
 
+  home: {
+    eyebrow: "Milano · Salento",
+    titleLine1: "Quando il design",
+    titleLine2: "diventa casa.",
+    subtitle:
+      "Due ville con piscina nel Salento e due suite di design a Milano, curate in ogni dettaglio.",
+    ctaBook: "Prenota",
+    ctaDiscover: "Scopri le residenze",
+    rating: "4,9 / 5",
+    ratingNote: "oltre 200 recensioni",
+    ratingBadges: "Airbnb Superhost · Booking.com Award",
+    destTitle: "Dove vuoi andare?",
+    destBody:
+      "Il mare e gli ulivi del Capo di Leuca, oppure il cuore di Milano a due passi dalla metro.",
+    destSalento: "2 ville con piscina · da €{p}",
+    destMilano: "2 suite a Porta Romana · da €{p}",
+    resTitle: "Le residenze",
+    guests: "{n} ospiti",
+    bedroomOne: "1 camera",
+    bedroomMany: "{n} camere",
+    whyTitle: "Perché prenotare con noi",
+    why: [
+      { title: "Senza commissioni", desc: "Prenoti direttamente con noi, con conferma immediata." },
+      { title: "Check in flessibile", desc: "In tutte e quattro le residenze, a Milano e in Salento." },
+      { title: "Assistenza 24 ore", desc: "Sempre disponibili, prima, durante e dopo il soggiorno." },
+    ],
+    ctaTitle: "Pronto a partire?",
+    ctaBody: "Scegli la casa e le date, oppure scrivici per una richiesta su misura.",
+    whatsapp: "WhatsApp",
+  },
+
   why: [
     {
       number: "4.9",
@@ -89,6 +120,29 @@ export const it = {
   ],
 
   property: {
+    readMore: "Leggi tutto",
+    readLess: "Mostra meno",
+    highlights: "In evidenza",
+    allAmenities: "Tutte le {n} dotazioni",
+    lessAmenities: "Mostra meno",
+    knowTitle: "Da sapere",
+    checkIn: "Check in",
+    checkInValue: "dalle 16:00",
+    checkOut: "Check out",
+    checkOutValue: "entro le 10:00",
+    minStay: "Soggiorno minimo",
+    nights: "{n} notti",
+    pets: "Animali",
+    petsValue: "non ammessi",
+    where: "Dove si trova",
+    openMaps: "Apri in Google Maps",
+    viewPhotos: "Vedi le {n} foto",
+    checkDates: "Verifica date",
+    priceFrom: "da €{n}",
+    perNight: "a notte",
+    factGuests: "ospiti",
+    factBedrooms: "camere",
+    factBathrooms: "bagni",
     guests: "{n} ospiti",
     bedroomOne: "camera da letto",
     bedroomMany: "camere da letto",
@@ -136,6 +190,8 @@ export const it = {
     closeGallery: "Chiudi galleria",
     prevPhoto: "Foto precedente",
     nextPhoto: "Foto successiva",
+    showAll: "Vedi tutte le {n} foto",
+    more: "+{n} foto",
   },
 
   footer: {

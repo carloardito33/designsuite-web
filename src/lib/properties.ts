@@ -11,6 +11,18 @@ export type LocalizedPropertyContent = {
   metaDescription: string;
 };
 
+export type HighlightIcon =
+  | "pool"
+  | "kitchen"
+  | "sun"
+  | "car"
+  | "building"
+  | "metro"
+  | "snow"
+  | "washer"
+  | "tv"
+  | "terrace";
+
 export type Property = {
   slug: string;
   region: "salento" | "milano";
@@ -23,6 +35,12 @@ export type Property = {
   cin: string;
   mapsUrl?: string;
   smoobuApartmentId?: string;
+  /** Prezzo minimo a notte mostrato su card e scheda. */
+  priceFrom: number;
+  /** Soggiorno minimo in notti. */
+  minNights: number;
+  /** Dotazioni in evidenza: indice nell'elenco amenities e icona. */
+  highlights: { i: number; icon: HighlightIcon }[];
   /** Video tour (16:9, web-optimised) shown on the property page. */
   video?: { src: string; poster: string };
   guests: number;
@@ -48,6 +66,9 @@ export const properties: Property[] = [
     cin: "IT075050C200037136",
     mapsUrl: "https://maps.app.goo.gl/LTJLdXiiC21gnq8p7",
     smoobuApartmentId: "1894201",
+    priceFrom: 300,
+    minNights: 4,
+    highlights: [{ i: 0, icon: "pool" }, { i: 3, icon: "kitchen" }, { i: 6, icon: "sun" }, { i: 20, icon: "car" }],
     video: {
       src: "/videos/bosco-degli-ulivi.mp4",
       poster: "/videos/bosco-degli-ulivi-poster.jpg",
@@ -174,6 +195,9 @@ export const properties: Property[] = [
     cin: "IT075019C200065154",
     mapsUrl: "https://maps.app.goo.gl/RRobRbgUPwahZ6jp6",
     smoobuApartmentId: "1894199",
+    priceFrom: 400,
+    minNights: 4,
+    highlights: [{ i: 0, icon: "pool" }, { i: 3, icon: "kitchen" }, { i: 20, icon: "sun" }, { i: 21, icon: "car" }],
     video: {
       src: "/videos/villa-crea.mp4",
       poster: "/videos/villa-crea-poster.jpg",
@@ -287,6 +311,9 @@ export const properties: Property[] = [
     cin: "IT015146C2QP4BXVAW",
     mapsUrl: "https://maps.app.goo.gl/HeYwR8qa8BU67beF8",
     smoobuApartmentId: "2502833",
+    priceFrom: 90,
+    minNights: 2,
+    highlights: [{ i: 0, icon: "terrace" }, { i: 3, icon: "building" }, { i: 4, icon: "metro" }, { i: 8, icon: "snow" }],
     guests: 4,
     bedrooms: 1,
     bathrooms: 1,
@@ -373,6 +400,9 @@ export const properties: Property[] = [
     cin: "IT015146C2Y9TJUBD6",
     mapsUrl: "https://maps.app.goo.gl/kYRrsSW8tkU15jFk8",
     smoobuApartmentId: "1894203",
+    priceFrom: 90,
+    minNights: 2,
+    highlights: [{ i: 2, icon: "metro" }, { i: 5, icon: "washer" }, { i: 3, icon: "tv" }, { i: 7, icon: "snow" }],
     guests: 4,
     bedrooms: 1,
     bathrooms: 1,

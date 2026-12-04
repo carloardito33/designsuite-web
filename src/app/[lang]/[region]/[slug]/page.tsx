@@ -3,14 +3,39 @@ import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import {
-  Users,
-  Bed,
-  Bath,
   MapPin,
-  Check,
   MessageCircle,
   ArrowLeft,
+  WavesLadder,
+  UtensilsCrossed,
+  Sun,
+  Car,
+  Building2,
+  TrainFront,
+  Snowflake,
+  WashingMachine,
+  Tv,
+  Trees,
 } from "lucide-react";
+import type { HighlightIcon } from "@/lib/properties";
+import {
+  ExpandableList,
+  OpenGalleryButton,
+  ReadMore,
+} from "@/components/property-extras";
+
+const HIGHLIGHT_ICONS: Record<HighlightIcon, typeof Sun> = {
+  pool: WavesLadder,
+  kitchen: UtensilsCrossed,
+  sun: Sun,
+  car: Car,
+  building: Building2,
+  metro: TrainFront,
+  snow: Snowflake,
+  washer: WashingMachine,
+  tv: Tv,
+  terrace: Trees,
+};
 import {
   getProperty,
   localizeProperty,
@@ -103,154 +128,160 @@ export default async function PropertyPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
-      {/* Hero */}
-      <section className="relative h-[70vh] min-h-[480px] bg-[var(--charcoal)]">
+
+      {/* Apertura */}
+      <section className="relative h-[70vh] min-h-[480px] bg-[var(--night)]">
         <Image
           src={property.heroImage}
           alt={property.name}
           fill
           priority
           sizes="100vw"
-          className="object-cover opacity-80"
+          className="object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
-        <div className="absolute bottom-0 left-0 right-0 max-w-6xl mx-auto px-6 pb-12">
-          <p className="text-xs tracking-[0.3em] uppercase text-white/60 mb-3 flex items-center gap-2">
-            <MapPin size={11} />
-            {property.location}
-          </p>
-          <h1 className="font-serif text-5xl md:text-6xl font-light text-white">
-            {property.name}
-          </h1>
+        <div className="absolute inset-0 bg-gradient-to-t from-[rgba(22,34,25,0.85)] via-[rgba(22,34,25,0.1)] to-[rgba(22,34,25,0.35)]" />
+        <div className="absolute bottom-0 left-0 right-0 max-w-6xl mx-auto px-6 pb-12 flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p className="text-xs tracking-[0.3em] uppercase text-[var(--gold)] mb-3 flex items-center gap-2">
+              <MapPin size={11} />
+              {property.location}
+            </p>
+            <h1 className="font-serif text-5xl md:text-6xl font-light text-white">
+              {property.name}
+            </h1>
+            <p className="mt-3 text-white/85 max-w-xl">{property.subtitle}</p>
+          </div>
+          <OpenGalleryButton
+            label={t(d.property.viewPhotos, { n: gallery.length })}
+            className="flex items-center gap-2.5 bg-white/90 text-[var(--night)] rounded-full px-5 py-3 text-xs tracking-[0.16em] uppercase hover:bg-[var(--gold)] transition-colors"
+          />
         </div>
       </section>
 
-      {/* Stats */}
-      <div className="max-w-6xl mx-auto px-6">
-        <div className="flex flex-wrap gap-6 py-8 border-b border-[var(--border)] text-sm text-[var(--charcoal)]/60">
-          <span className="flex items-center gap-2">
-            <Users size={14} />
-            {t(d.property.guests, { n: property.guests })}
-          </span>
-          <span className="flex items-center gap-2">
-            <Bed size={14} />
-            {property.bedrooms}{" "}
-            {property.bedrooms === 1
-              ? d.property.bedroomOne
-              : d.property.bedroomMany}
-          </span>
-          <span className="flex items-center gap-2">
-            <Bath size={14} />
-            {property.bathrooms}{" "}
-            {property.bathrooms === 1
-              ? d.property.bathroomOne
-              : d.property.bathroomMany}
-          </span>
-          <a
-            href={
-              property.mapsUrl ??
-              `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(property.address)}`
-            }
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 hover:text-[var(--charcoal)] transition-colors underline-offset-4 hover:underline"
-          >
-            <MapPin size={14} />
-            {property.address}
-          </a>
+      {/* Barra con i dati chiave e il prezzo */}
+      <div className="bg-[var(--night)] text-white">
+        <div className="max-w-6xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-x-10 gap-y-4">
+          <div className="flex flex-wrap gap-x-10 gap-y-2 text-sm">
+            <span><strong className="text-xl font-normal text-[var(--gold)]">{property.guests}</strong> {d.property.factGuests}</span>
+            <span><strong className="text-xl font-normal text-[var(--gold)]">{property.bedrooms}</strong> {d.property.factBedrooms}</span>
+            <span><strong className="text-xl font-normal text-[var(--gold)]">{property.bathrooms}</strong> {d.property.factBathrooms}</span>
+          </div>
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+            <p className="text-sm">
+              <strong className="text-2xl font-normal">{t(d.property.priceFrom, { n: property.priceFrom })}</strong>{" "}
+              {d.property.perNight}
+            </p>
+            <BookingButton
+              apartmentId={property.smoobuApartmentId}
+              lang={locale}
+              labels={d.booking}
+              className="px-7 py-3.5 bg-[var(--gold)] text-[var(--night)] text-xs tracking-widest uppercase hover:bg-[var(--gold-lt)] transition-colors"
+            >
+              {d.property.checkDates}
+            </BookingButton>
+          </div>
         </div>
-        <p className="text-xs text-[var(--charcoal)]/40 pt-3">
-          {t(d.property.cinLine, { cin: property.cin, owner: property.owner })}
-        </p>
+      </div>
 
-        {/* Two-column body */}
-        <div className="grid lg:grid-cols-3 gap-16 py-16">
+      <div className="max-w-6xl mx-auto px-6">
+        {/* Descrizione, dotazioni e riquadro "Da sapere" */}
+        <div className="grid lg:grid-cols-3 gap-12 lg:gap-16 py-16">
           <div className="lg:col-span-2">
             <h2 className="font-serif text-3xl font-light text-[var(--charcoal)] mb-6">
               {property.subtitle}
             </h2>
-            <div className="space-y-4 text-[var(--charcoal)]/75 leading-relaxed">
-              {property.description.map((p, i) => (
-                <p key={i}>{p}</p>
-              ))}
-            </div>
+            <ReadMore
+              paragraphs={property.description}
+              more={d.property.readMore}
+              less={d.property.readLess}
+            />
 
-            <div className="mt-12">
-              <h3 className="font-serif text-2xl font-light text-[var(--charcoal)] mb-6">
-                {d.property.amenities}
-              </h3>
-              <ul className="grid sm:grid-cols-2 gap-2">
-                {property.amenities.map((a) => (
+            <h3 className="mt-12 mb-5 text-sm tracking-[0.16em] uppercase text-[var(--charcoal)]">
+              {d.property.highlights}
+            </h3>
+            <ul className="grid grid-cols-2 md:grid-cols-4 gap-3">
+              {property.highlights.map(({ i, icon }) => {
+                const Icon = HIGHLIGHT_ICONS[icon];
+                return (
                   <li
-                    key={a}
-                    className="flex items-center gap-2.5 text-sm text-[var(--charcoal)]/75"
+                    key={i}
+                    className="bg-[var(--beige)] rounded-xl p-5 flex flex-col gap-3 text-sm text-[var(--charcoal)]"
                   >
-                    <Check
-                      size={13}
-                      className="text-[var(--gold-dk)] shrink-0"
-                    />
-                    {a}
+                    <Icon size={24} strokeWidth={1.5} className="text-[var(--night)]" />
+                    {property.amenities[i]}
                   </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="mt-10">
-              <h3 className="font-serif text-2xl font-light text-[var(--charcoal)] mb-6">
-                {d.property.services}
-              </h3>
-              <ul className="space-y-2">
-                {property.services.map((s) => (
-                  <li
-                    key={s}
-                    className="flex items-center gap-2.5 text-sm text-[var(--charcoal)]/75"
-                  >
-                    <Check
-                      size={13}
-                      className="text-[var(--gold-dk)] shrink-0"
-                    />
-                    {s}
-                  </li>
-                ))}
-              </ul>
+                );
+              })}
+            </ul>
+            <div className="mt-6">
+              <ExpandableList
+                items={[...property.amenities, ...property.services]}
+                openLabel={t(d.property.allAmenities, {
+                  n: property.amenities.length + property.services.length,
+                })}
+                closeLabel={d.property.lessAmenities}
+              />
             </div>
           </div>
 
-          {/* Sidebar: booking */}
           <aside className="lg:col-span-1">
-            <div className="sticky top-24 bg-[var(--beige)] p-8 space-y-4">
-              <p className="font-serif text-xl font-light text-[var(--charcoal)]">
-                {d.property.bookTitle}
+            <div className="sticky top-24 bg-[var(--beige)] rounded-2xl p-8 space-y-5">
+              <p className="text-sm tracking-[0.16em] uppercase text-[var(--charcoal)]">
+                {d.property.knowTitle}
               </p>
-              <p className="text-sm text-[var(--charcoal)]/60 leading-relaxed">
-                {d.property.bookBody}
-              </p>
+              <dl className="text-sm text-[var(--charcoal)]">
+                {[
+                  [d.property.checkIn, d.property.checkInValue],
+                  [d.property.checkOut, d.property.checkOutValue],
+                  [d.property.minStay, t(d.property.nights, { n: property.minNights })],
+                  [d.property.pets, d.property.petsValue],
+                ].map(([k, v], idx, arr) => (
+                  <div
+                    key={k}
+                    className={`flex justify-between gap-4 py-2.5 ${idx < arr.length - 1 ? "border-b border-[var(--border)]" : ""}`}
+                  >
+                    <dt className="text-[var(--charcoal)]/70">{k}</dt>
+                    <dd className="font-normal">{v}</dd>
+                  </div>
+                ))}
+              </dl>
               <BookingButton
                 apartmentId={property.smoobuApartmentId}
                 lang={locale}
                 labels={d.booking}
-                className="flex items-center justify-center gap-2 w-full py-3.5 bg-[var(--warm-brown)] text-[var(--night)] text-sm tracking-widest uppercase hover:bg-[var(--gold-lt)] transition-colors"
+                className="flex items-center justify-center gap-2 w-full py-3.5 bg-[var(--gold)] text-[var(--night)] text-xs tracking-widest uppercase hover:bg-[var(--gold-lt)] transition-colors"
               >
                 {d.property.bookOnline}
               </BookingButton>
               <a
                 href={WHATSAPP_URL}
-                className="flex items-center justify-center gap-2 w-full py-3.5 bg-[var(--night)] text-white text-sm tracking-widest uppercase hover:bg-[var(--olive-lt)] transition-colors"
+                className="flex items-center justify-center gap-2 w-full py-3.5 bg-[var(--night)] text-white text-xs tracking-widest uppercase hover:bg-[var(--olive-lt)] transition-colors"
               >
                 <MessageCircle size={15} />
                 {d.property.whatsapp}
               </a>
-              <p className="text-xs text-[var(--charcoal)]/40 pt-2">
-                {d.property.bookNote}
-              </p>
+              <p className="text-xs text-[var(--charcoal)]/60">{d.property.bookNote}</p>
             </div>
           </aside>
         </div>
 
-        {/* Video tour */}
+        {/* Galleria a mosaico */}
+        <div className="pb-16">
+          <h3 className="mb-6 text-sm tracking-[0.16em] uppercase text-[var(--charcoal)]">
+            {d.property.gallery}
+          </h3>
+          <PropertyGallery
+            images={gallery}
+            name={property.name}
+            labels={d.galleryUi}
+            coverImage={property.heroImage}
+          />
+        </div>
+
+        {/* Video */}
         {property.video && (
           <div className="pb-16">
-            <h3 className="font-serif text-3xl font-light text-[var(--charcoal)] mb-8">
+            <h3 className="mb-6 text-sm tracking-[0.16em] uppercase text-[var(--charcoal)]">
               {d.property.video}
             </h3>
             <video
@@ -259,28 +290,44 @@ export default async function PropertyPage({ params }: Props) {
               controls
               playsInline
               preload="none"
-              className="w-full aspect-video bg-[var(--charcoal)]"
+              className="w-full aspect-video bg-[var(--night)] rounded-2xl"
             />
           </div>
         )}
 
-        {/* Gallery */}
-        <div className="pb-16">
-          <h3 className="font-serif text-3xl font-light text-[var(--charcoal)] mb-8">
-            {d.property.gallery}
-          </h3>
-          <PropertyGallery
-            images={gallery}
-            name={property.name}
-            labels={d.galleryUi}
-          />
+        {/* Dove si trova */}
+        <div className="mb-16 bg-[var(--beige)] rounded-2xl p-8 md:p-10 flex flex-wrap items-center justify-between gap-6">
+          <div className="space-y-2">
+            <h3 className="text-sm tracking-[0.16em] uppercase text-[var(--charcoal)]">
+              {d.property.where}
+            </h3>
+            <p className="text-[var(--charcoal)]/80 flex items-center gap-2">
+              <MapPin size={15} />
+              {property.address}
+            </p>
+          </div>
+          <a
+            href={
+              property.mapsUrl ??
+              `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(property.address)}`
+            }
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border border-[var(--night)] text-[var(--night)] rounded-full px-6 py-3 text-xs tracking-[0.16em] uppercase hover:bg-[var(--night)] hover:text-white transition-colors"
+          >
+            {d.property.openMaps}
+          </a>
         </div>
 
-        {/* Back link */}
+        <p className="text-xs text-[var(--charcoal)]/50 pb-6">
+          {t(d.property.cinLine, { cin: property.cin, owner: property.owner })}
+        </p>
+
+        {/* Ritorno all'elenco */}
         <div className="pb-16 border-t border-[var(--border)] pt-10">
           <Link
             href={backHref}
-            className="flex items-center gap-2 text-sm text-[var(--charcoal)]/50 hover:text-[var(--charcoal)] transition-colors"
+            className="flex items-center gap-2 text-sm text-[var(--charcoal)]/60 hover:text-[var(--charcoal)] transition-colors"
           >
             <ArrowLeft size={14} />
             {backLabel}
