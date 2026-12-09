@@ -91,7 +91,10 @@ export default async function SwitchBotPage({ searchParams }: { searchParams: Pr
                 <table className="g-table">
                   <thead><tr><th>Nome</th><th>Codice</th><th>Tipo</th><th>Stato</th><th>Creato</th><th></th></tr></thead>
                   <tbody>
-                    {(kp.keyList ?? []).map((c) => (
+                    {[...(kp.keyList ?? [])]
+                      // Prima i codici a tempo (e monouso), poi i permanenti; dentro ogni gruppo i più recenti in alto.
+                      .sort((a, b) => Number(a.type === "permanent") - Number(b.type === "permanent") || (b.createTime ?? 0) - (a.createTime ?? 0))
+                      .map((c) => (
                       <tr key={c.id}>
                         <td>{c.name}</td>
                         <td style={{ letterSpacing: "0.06em", fontVariantNumeric: "tabular-nums" }}>{decryptPasscode(c.password as string | undefined, c.iv as string | undefined) ?? codeByKeyName.get(c.name) ?? <span className="g-muted">non disponibile</span>}</td>
