@@ -244,12 +244,14 @@ export function TerminiEn() {
               <strong>
                 Suite Porta Romana and Suite Porta Romana 2 (Milan)
               </strong>
-              : € 9.50 per person per night, according to the rate and terms set
-              by the regulations of the Municipality of Milan;
+              : € 9.50 per person per night in 2026 and € 4.80 from 1 January
+              2027, according to the rates and terms set by the Municipality of
+              Milan;
             </li>
             <li>
               <strong>Bosco degli Ulivi (Morciano di Leuca)</strong>: € 1.30 per
-              person per night, according to the municipal resolution in force;
+              person per night, from 15 June to 15 September and for up to 7
+              consecutive nights, according to the municipal resolution in force;
             </li>
             <li>
               <strong>Villa Crea (Castrignano del Capo)</strong>: € 1.00 per
@@ -366,7 +368,7 @@ export function TerminiEn() {
         </section>
 
         <p className="text-xs text-[var(--charcoal)]/40 pt-6 border-t border-[var(--border)]">
-          Last updated: November 2026
+          Last updated: December 2026
         </p>
       </div>
     </div>

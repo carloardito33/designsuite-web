@@ -152,6 +152,7 @@ export default async function Home({
                   <strong className="text-lg font-normal">{t(d.card.priceFrom, { n: p.priceFrom })}</strong>{" "}
                   {d.card.perNight}
                 </span>
+                <span className="text-[11px] text-[var(--charcoal)]/55">CIN {p.cin}</span>
               </Link>
             );
           })}

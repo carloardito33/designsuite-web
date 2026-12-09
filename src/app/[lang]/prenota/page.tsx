@@ -47,6 +47,7 @@ export default async function PrenotaPage({
         priceFrom: p.priceFrom,
         apartmentId: p.smoobuApartmentId,
         href: localizedPath(lang, `/${p.region}/${p.slug}`),
+        cin: p.cin,
       };
     });
 

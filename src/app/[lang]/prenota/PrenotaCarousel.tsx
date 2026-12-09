@@ -17,6 +17,7 @@ export type PrenotaHome = {
   priceFrom?: number;
   apartmentId?: string;
   href: string;
+  cin: string;
 };
 
 type Labels = {
@@ -145,6 +146,7 @@ export function PrenotaCarousel({
             </button>
             <div className="p-6 flex flex-col gap-4 flex-1">
               <p className="text-sm text-[var(--charcoal)]/75 leading-relaxed">{home.subtitle}</p>
+              <p className="text-[11px] text-[var(--charcoal)]/55">CIN {home.cin}</p>
               <div className="flex items-center justify-between gap-4 text-sm text-[var(--charcoal)]/80 mt-auto">
                 <span className="flex items-center gap-2">
                   <Users size={14} />

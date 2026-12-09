@@ -145,6 +145,9 @@ export default async function RegionPage({ params }: Props) {
           })}
         </div>
         <p className="mt-10 text-sm text-[var(--charcoal)]/70">{t(rp.minStay, { n: minNights })}</p>
+        <p className="mt-2 text-xs text-[var(--charcoal)]/55">
+          {homes.map((p) => `${p.name}: CIN ${p.cin}`).join(" · ")}
+        </p>
       </section>
 
       {/* L'altra destinazione */}

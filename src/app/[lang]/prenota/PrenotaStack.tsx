@@ -183,6 +183,7 @@ export function PrenotaStack({
         className="max-w-xl mx-auto px-6 mt-6 text-center flex flex-col items-center gap-4"
       >
         <p className="text-[var(--charcoal)]/75 leading-relaxed">{current.subtitle}</p>
+        <p className="text-[11px] text-[var(--charcoal)]/55 -mt-2">CIN {current.cin}</p>
         <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 text-sm text-[var(--charcoal)]/80">
           <span className="flex items-center gap-2">
             <Users size={14} />

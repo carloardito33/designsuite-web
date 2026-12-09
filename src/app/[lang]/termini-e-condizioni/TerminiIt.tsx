@@ -248,12 +248,14 @@ export function TerminiIt() {
               <strong>
                 Suite Porta Romana e Suite Porta Romana 2 (Milano)
               </strong>
-              : € 9,50 per persona per notte, secondo la tariffa e le modalità
-              previste dal regolamento del Comune di Milano;
+              : € 9,50 per persona per notte nel 2026 e € 4,80 dal 1° gennaio
+              2027, secondo le tariffe e le modalità previste dal Comune di
+              Milano;
             </li>
             <li>
               <strong>Bosco degli Ulivi (Morciano di Leuca)</strong>: € 1,30 per
-              persona per notte, secondo la delibera comunale vigente;
+              persona per notte, dal 15 giugno al 15 settembre e per un massimo
+              di 7 notti consecutive, secondo la delibera comunale vigente;
             </li>
             <li>
               <strong>Villa Crea (Castrignano del Capo)</strong>: € 1,00 per
@@ -375,7 +377,7 @@ export function TerminiIt() {
         </section>
 
         <p className="text-xs text-[var(--charcoal)]/40 pt-6 border-t border-[var(--border)]">
-          Ultimo aggiornamento: novembre 2026
+          Ultimo aggiornamento: dicembre 2026
         </p>
       </div>
     </div>
